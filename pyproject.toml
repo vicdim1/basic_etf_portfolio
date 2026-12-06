@@ -1,0 +1,24 @@
+[project]
+name = "basic-etf-portfolio"
+version = "0.1.0"
+description = "A basic ETF portfolio pipeline: ranking model, portfolio rules, backtest and run log."
+requires-python = ">=3.13,<3.14"
+# The ml4t packages are tied to each other by version. Do not upgrade one on its own.
+dependencies = [
+    "arch==9.0.0",
+    "ipykernel>=6",
+    "lightgbm==4.7.0",
+    "matplotlib>=3.10,<4",
+    "ml4t-backtest==0.1.6",
+    "ml4t-data==0.1.5",
+    "ml4t-diagnostic==0.1.9",
+    "ml4t-engineer==0.1.6",
+    "mlflow==3.18.0",
+    "numpy>=2,<3",
+    "polars==1.44.2",
+    "scikit-learn>=1.7,<2",
+    "skfolio==1.14.6",
+]
+
+[tool.uv]
+package = false

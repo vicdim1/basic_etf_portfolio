@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# outputs of a run; they stay on this machine
+results/
+run_log/
+*.db
+
+# licensed course data; see data/README.md
+data/*.parquet
+data/prices.json
